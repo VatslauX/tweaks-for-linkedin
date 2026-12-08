@@ -1,12 +1,16 @@
 # Privacy Policy: Tweaks for LinkedIn (unofficial)
 
-_Last updated: 23 November 2026_
+_Last updated: 8 December 2026_
 
 Tweaks for LinkedIn is an unofficial browser extension that changes how `www.linkedin.com` looks. It is not affiliated with LinkedIn.
 
 ## Summary
 
-The extension does not collect, sell, or share your data. It has no server, analytics, or remote code, and it makes no network requests. Nothing is sent to the developer.
+To apply some filters, the extension reads short pieces of text on LinkedIn pages, in your browser only. It stores your switches and the company names you type. It never sends, sells, or shares any of this. It has no server, analytics, or remote code, and it makes no network requests. Nothing is sent to the developer.
+
+## Limited Use
+
+Tweaks for LinkedIn's use of information complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), including the Limited Use requirements. Information is used only to provide the features described here.
 
 ## What the extension reads
 

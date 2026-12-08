@@ -10,7 +10,7 @@ A small Chrome extension for a calmer LinkedIn. Hide the clutter, give your feed
 
 > **Unofficial.** Not affiliated with, endorsed by, or supported by LinkedIn. LinkedIn is a trademark of LinkedIn Corporation.
 
-> **Use at your own risk.** LinkedIn's [User Agreement](https://www.linkedin.com/legal/user-agreement) and [rules on browser extensions](https://www.linkedin.com/help/linkedin/answer/a1341387) do not allow tools that change how the site looks or remove ads, and LinkedIn can restrict or close accounts that break them. This applies to every tweak here. If your LinkedIn account is important to you, weigh that before installing.
+> **Use at your own risk.** LinkedIn's [User Agreement](https://www.linkedin.com/legal/user-agreement) and [rules on browser extensions](https://www.linkedin.com/help/linkedin/answer/a1341387) do not allow tools that change how the site looks or remove ads, and LinkedIn can restrict or close accounts that break them. This applies to every tweak here. If your LinkedIn account is important to you, weigh that before installing. See the [Terms of Use](TERMS.md).
 
 ## Features
 

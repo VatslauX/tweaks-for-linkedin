@@ -19,14 +19,14 @@ const LIO_TWEAKS = [
   { key: 'premium', tab: 'all', label: 'Hide Premium promos', on: true },
   { key: 'chatbar', tab: 'all', label: 'Hide floating Messaging bar', on: true },
   { key: 'wide', tab: 'all', label: 'Same width on all tabs', hint: 'Network, Jobs, Messaging, Notifications. Needs the banner and footer hidden', on: true, needs: ['ad', 'footer'] },
-  { key: 'promoted', tab: 'home', label: 'Block promoted', counter: true, on: false }, // opt-in: removing ads carries account risk
-  { key: 'show1st', tab: 'home', label: 'Show 1st connections', on: true },
+  { key: 'promoted', tab: 'home', label: 'Block promoted', hint: 'Reads post labels, only in your browser', counter: true, on: false }, // opt-in: removing ads carries account risk
+  { key: 'show1st', tab: 'home', label: 'Show 1st connections', hint: 'Connection switches read post labels, only in your browser. English only', on: true },
   { key: 'show2nd', tab: 'home', label: 'Show 2nd connections', on: true },
   { key: 'show3rd', tab: 'home', label: 'Show 3rd+ connections', on: true },
   { key: 'showOther', tab: 'home', label: 'Show everyone else', hint: 'Companies, people you follow, and posts with no degree', on: true },
   { key: 'follow', tab: 'home', label: 'Hide Add to your feed', on: true },
   { key: 'widen', tab: 'home', label: 'Widen the feed', hint: 'Needs the banner, footer, puzzles and Add to your feed hidden', on: true, needs: ['ad', 'footer', 'puzzles', 'follow'] },
-  { key: 'hideCompany', tab: 'network', label: 'Hide people at my company', hint: 'Only when their headline names it', companies: true, on: true }
+  { key: 'hideCompany', tab: 'network', label: 'Hide people at my company', hint: 'Compares headlines with your names, only in your browser', companies: true, on: true }
 ];
 
 const LIO_DEFAULTS = Object.fromEntries(LIO_TWEAKS.map(t => [t.key, t.on]));
