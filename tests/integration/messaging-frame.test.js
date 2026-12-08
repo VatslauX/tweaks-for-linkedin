@@ -39,7 +39,7 @@ test('the frame style follows the switches, including a layout tweak they block'
   await w.set({ ad: false });
   assert.ok(!css(frame).includes('section:has(> iframe)'));
   assert.ok(!css(frame).includes('grid-template-columns'), 'the width needs the banner hidden');
-  assert.ok(css(frame).includes('about.linkedin.com'));
+  assert.ok(css(frame).includes('aside > footer'), 'the footer rule stays');
   await w.set({ ad: true, chatbar: false });
   assert.ok(css(frame).includes('section:has(> iframe)'));
   assert.ok(!css(frame).includes('msg-overlay-list-bubble'));

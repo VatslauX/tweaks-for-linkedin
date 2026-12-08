@@ -63,6 +63,12 @@ test('release: the manifest, package, lockfile and changelog share one version',
   assert.strictEqual(changelog.match(/^## (\d+\.\d+\.\d+)/m)?.[1], manifest.version);
 });
 
+test('release: the package carries the same LICENSE and NOTICE as the repository', () => {
+  for (const f of ['LICENSE', 'NOTICE']) {
+    assert.strictEqual(fs.readFileSync(path.join(EXT, f), 'utf8'), fs.readFileSync(path.join(__dirname, '../..', f), 'utf8'), f);
+  }
+});
+
 test('source: no remote code, network calls, unsafe HTML or page actions', () => {
   const banned = [/\beval\s*\(/, /new Function/, /\bfetch\s*\(/, /XMLHttpRequest/, /sendBeacon/, /WebSocket/, /postMessage/,
     /console\.(log|info|debug)/, /innerHTML/, /insertAdjacentHTML/, /setHTMLUnsafe/, /document\.write/,

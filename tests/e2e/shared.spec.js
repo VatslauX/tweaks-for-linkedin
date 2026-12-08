@@ -151,6 +151,15 @@ test('the popup groups switches by tab and leaves out empty tabs', async ({ popu
   await expect(popup.locator('input[data-key]')).toHaveCount(14);
 });
 
+test('the popup states the account risk, the reload step, and what each filter reads', async ({ popup }) => {
+  await expect(popup.locator('header small')).toHaveText([
+    'Unofficial. Using it can get your LinkedIn account restricted.', 'Just installed? Reload your LinkedIn tabs.']);
+  const hint = key => popup.locator('label', { has: popup.locator(`input[data-key="${key}"]`) }).locator('small');
+  await expect(hint('promoted')).toHaveText('Reads post labels, only in your browser');
+  await expect(hint('show1st')).toHaveText('Connection switches read post labels, only in your browser. English only');
+  await expect(hint('hideCompany')).toHaveText('Compares headlines with your names, only in your browser');
+});
+
 test('other LinkedIn pages are left alone', async ({ context }) => {
   const page = await open(context, '/learning/');
   await expect(page.locator('#rail')).toBeVisible();
